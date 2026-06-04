@@ -1,0 +1,16 @@
+server:
+  port: 8090
+  servlet:
+    context-path: /api/v1
+
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: update
+  datasource:
+    url: jdbc:postgresql://localhost:5432/e_learning
+    driver-class-name: org.postgresql.Driver
+    username: postgres
+    password:
+application:
+  name: e-learning
